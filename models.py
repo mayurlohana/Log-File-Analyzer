@@ -1,0 +1,10 @@
+from dataclasses import dataclass
+from datetime import datetime
+
+@dataclass
+class LogEntry:
+    timestamp: datetime
+    level: str
+    message: str
+    raw: str
+    malformed: bool = False

@@ -1,23 +1,46 @@
 # Log File Analyzer
 
 ## Description
-A Python program that parses `.log` files and generates useful summaries and visualizations.
+A flexible, OOP-based Python program that parses `.log` files, extracts timestamp and log level data, and generates useful summaries and visualizations. It handles malformed lines gracefully and supports both Command-Line (CLI) and Graphical User Interface (GUI) interactions.
+
+## Features
+- **Regex-based Parsing:** Extracts timestamps and levels (`INFO`, `WARNING`, `ERROR`, `DEBUG`) and automatically ignores or notes malformed entries.
+- **Detailed Summary:** Generates summaries including log level counts, time range of logs, and frequent errors.
+- **Visualization:** Integrates `matplotlib` to render a bar chart of log frequencies.
+- **Data Export:** Capability to dump parsed logs into structured `.json` formats.
+- **Search & Filter:** CLI/GUI features allowing filtering by level and exact keyword matching.
+- **GUI Operations:** Simple `tkinter` built layout for visual selection and interactive filtering.
 
 ## Getting Started
-1. Clone this repository or download the files.
-2. Install required packages if necessary.
 
-Keep in mind that the code must be written in OOP.
+### Prerequisites
+Make sure you have Python 3.8+ installed. Install the requirements via:
+```bash
+pip install -r requirements.txt
+```
+*(Requires `matplotlib` for charting)*
 
-## Tasks
-- Understand `.log` file formats. Use sample logs. Plan regex for extracting levels and timestamps.
-- Implement log parser with support for `INFO`, `ERROR`, `WARNING`.
-- Count and display logs per type. Save results to JSON.
-- Add search/filter by keyword and date.
-- Generate summary report (total entries, first/last log, common errors).
-- Visualize log frequency using matplotlib (bar chart or timeline).
-- Add CLI arguments for automation, GUI for log analysis.
-- Test with large logs, handle malformed lines.
-- Final testing. Create README with instructions and screenshots. Submit as Git repo.
+### Usage
 
-## Estimated time to work 2 weeks
+**1. CLI Mode (Command Line)**
+Analyze a specific file and dump the summary layout in terminal:
+```bash
+python main.py sample_logs/server.log
+```
+
+Export structured JSON file:
+```bash
+python main.py sample_logs/server.log --export output.json
+```
+
+Launch log-level bar chart visualization:
+```bash
+python main.py sample_logs/server.log --plot
+```
+
+**2. GUI Mode (Graphical User Interface)**
+Just launch the analyzer with no arguments or use `--gui`:
+```bash
+python main.py
+```
+From the GUI, use the **Load Log File** to select your `.log` file, and interact with the Dropdowns and Search fields. Click **Show Stats Chart** for the graph.

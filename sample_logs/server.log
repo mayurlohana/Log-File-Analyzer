@@ -1,0 +1,20 @@
+[2024-05-10 08:15:22] [INFO] System boot sequence initiated.
+[2024-05-10 08:15:25] [INFO] Loading configuration from /etc/config.json
+[2024-05-10 08:15:30] [WARNING] Deprecated setting found in config.json: 'max_timeout'
+[2024-05-10 08:16:01] [INFO] Connection established with database server.
+[2024-05-10 08:20:15] [INFO] User admin logged into the system.
+[2024-05-10 08:25:00] [ERROR] File not found: /var/data/input.csv
+[2024-05-10 08:25:01] [ERROR] Failed to process batch job 1044A.
+[2024-05-10 08:30:12] [INFO] User guest logged into the system.
+[2024-05-10 08:45:00] [INFO] Scheduled maintenance task started.
+[2024-05-10 08:47:33] [WARNING] High memory usage detected: 85% capacity.
+This is a malformed log entry that does not follow the standard timestamp bracket format.
+[2024-05-10 08:50:00] [ERROR] Connection timeout while reaching external API.
+[2024-05-10 08:50:05] [ERROR] Connection timeout while reaching external API.
+[2024-05-10 08:51:10] [INFO] Retrying API connection...
+[2024-05-10 08:52:00] [INFO] API connection successful.
+2024-05-10 08:55:00 INFO - Another malformed line without brackets.
+[2024-05-10 09:00:00] [INFO] Scheduled maintenance task finished successfully.
+[2024-05-10 09:15:00] [WARNING] Disk space on /dev/sda1 is running low (10% remaining).
+[2024-05-10 09:30:00] [INFO] User admin logged out.
+[2024-05-10 09:35:05] [ERROR] Permission denied: Unable to write to /var/log/audit.log
